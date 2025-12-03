@@ -105,8 +105,5 @@ pip install PyQt5
 
 ## Tác Giả
 
-Phát triển bởi Antigravity AI Assistant
-
-## Giấy Phép
-
-MIT License
+người phát triển: Duck Việt
+hỗ trợ: claude 4.5 sonnet, antigravity ai assistant
